@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<!-- saved from url=(0181)file:///C:/Users/DELL/AppData/Local/Packages/5319275A.WhatsAppDesktop_cv1g1gvanyjgm/LocalState/sessions/68C41F31105BE16C925405BF1203799CCAC083C3/transfers/2026-48/BeyondMe.html#home -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BeyondMe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link href="./BeyondMe_files/css2" rel="stylesheet">
+<style>
+/* VOICE: warm, encouraging, a friendly school guide for kids
+   IDEA: a stack of pastel ribbon cards, like a student's discovery journal
+   PICTURE: a sunrise path of stepping stones leading "beyond" on the home screen
+   COLOUR and TYPE: pastel bands (blue, rose, butter, mint, lilac) on deep ink; Baloo 2 + Nunito
+   LAYOUT: one phone-width column, screens swap like app pages */
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f3ee,#14161f);--card:light-dark(#ffffff,#1e2130);--ink:light-dark(#1f2433,#eef0f6);--soft:light-dark(#5b6275,#a9afc2);
+--dark:light-dark(#2b2f3d,#0b0d14);--b1:light-dark(#cfe3ee,#23384a);--b2:light-dark(#f2cfd0,#4a2a31);--b3:light-dark(#f4e7c4,#463d22);
+--b4:light-dark(#d9ecc9,#2a4128);--b5:light-dark(#e3dcf3,#342c4d);--b6:light-dark(#f7dcc8,#4a3223);--ok:#2f9e5b;--no:#d24b4b;--acc:#f0a500}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+.app{max-width:560px;margin:0 auto;min-height:100vh;background:var(--card);box-shadow:0 0 40px rgba(0,0,0,.08)}
+h1,h2,h3{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.top{background:var(--dark);color:#fff;padding:14px 18px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:5}
+.top b{font-family:"Baloo 2";font-size:20px;letter-spacing:.5px;flex:1}
+.top button{background:rgba(255,255,255,.14);color:#fff;border:0;border-radius:10px;padding:8px 12px;font:700 14px Nunito;cursor:pointer;min-height:40px}
+.hero{padding:26px 20px 10px;text-align:center}
+.hero h1{font-size:46px;letter-spacing:1px}
+.hero .tag{font-style:italic;font-weight:800;color:var(--soft);font-size:19px;margin:2px 0 8px}
+.hero h2{font-size:22px;margin-bottom:8px}
+.hero p{color:var(--soft);margin:0 auto 6px;max-width:44ch}
+svg.path{width:100%;height:auto;display:block}
+.band{display:block;width:100%;border:0;padding:16px 18px;font:800 16px Nunito;color:var(--ink);text-align:center;cursor:pointer;min-height:56px;text-transform:uppercase;letter-spacing:.3px}
+.band:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:-3px}
+.band.dk{background:var(--dark);color:#fff}
+.band small{display:block;text-transform:none;font-weight:600;font-size:13px;color:var(--soft);letter-spacing:0}
+.band .tick{color:var(--ok);margin-left:6px}
+.c1{background:var(--b1)}.c2{background:var(--b2)}.c3{background:var(--b3)}.c4{background:var(--b4)}.c5{background:var(--b5)}.c6{background:var(--b6)}
+.sec{padding:18px}
+.sec>h2{font-size:26px;margin-bottom:4px}
+.lead{color:var(--soft);margin:0 0 14px}
+.box{border-radius:16px;overflow:hidden;margin:0 0 18px;border:1px solid light-dark(#e7e3dc,#2c3042)}
+.box h3{padding:12px 16px;font-size:18px;background:var(--b1)}
+.box .q{padding:12px 16px;font-weight:700}
+.opt{display:block;width:100%;border:0;border-top:1px solid rgba(0,0,0,.05);padding:13px 16px;font:700 15px Nunito;color:var(--ink);cursor:pointer;text-align:center;min-height:48px}
+.opt.sel{outline:3px solid var(--dark);outline-offset:-3px}
+.opt.right{background:#bfe8cc!important;color:#123}.opt.wrong{background:#f6c4c4!important;color:#123}
+.fb{padding:10px 16px;font-weight:800;min-height:20px;text-align:center}
+textarea,input,select{width:100%;font:16px Nunito;padding:12px;border-radius:12px;border:1px solid light-dark(#d9d4cb,#3a3f55);background:light-dark(#fff,#14161f);color:var(--ink)}
+textarea{min-height:80px;resize:vertical}
+.pad{padding:12px 16px}
+.btn{background:var(--dark);color:#fff;border:0;border-radius:12px;padding:12px 18px;font:800 15px Nunito;cursor:pointer;min-height:46px}
+.btn.alt{background:var(--b3);color:#1f2433}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:2px solid transparent;border-radius:999px;padding:9px 14px;font:700 15px Nunito;cursor:pointer;color:#1f2433;min-height:44px}
+.chip.on{border-color:var(--dark);box-shadow:inset 0 0 0 2px #fff}
+:root[data-theme=dark] .chip,.chip{color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.card{border-radius:14px;padding:14px;border:0;text-align:left;font:inherit;color:var(--ink);cursor:pointer;min-height:84px}
+.card b{display:block;font-family:"Baloo 2";font-size:18px}
+.card span{font-size:13px;color:var(--soft)}
+.meter{height:12px;border-radius:99px;background:light-dark(#eee9e1,#2a2e40);overflow:hidden}
+.meter i{display:block;height:100%;background:var(--acc);border-radius:99px}
+.row{display:flex;justify-content:space-between;gap:10px;font-weight:700;margin:10px 0 4px}
+.scale{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.scale .opt{border-left:1px solid rgba(0,0,0,.05);font-size:14px}
+.note{background:var(--dark);color:#fff;text-align:center;font-style:italic;padding:16px;font-weight:600}
+.goal{display:flex;gap:10px;align-items:center;padding:10px 16px;border-top:1px solid rgba(0,0,0,.06)}
+.goal input[type=checkbox]{width:22px;height:22px;flex:none}
+.goal span{flex:1}.goal span.done{text-decoration:line-through;color:var(--soft)}
+.goal button{border:0;background:none;color:var(--no);font:800 18px Nunito;cursor:pointer;min-width:40px;min-height:40px}
+.dlg{position:fixed;inset:0;background:rgba(10,12,20,.55);display:none;align-items:flex-end;justify-content:center;z-index:9}
+.dlg.open{display:flex}
+.dlg>div{background:var(--card);max-width:560px;width:100%;border-radius:20px 20px 0 0;padding:20px;max-height:85vh;overflow:auto}
+ul{padding-left:20px;margin:6px 0}
+.stat{display:flex;gap:10px;flex-wrap:wrap}.stat div{flex:1 1 120px;border-radius:14px;padding:12px}
+.stat b{font-family:"Baloo 2";font-size:30px;display:block;line-height:1}
+/* ===== Colourful theme ===== */
+body{background:radial-gradient(circle at 10% 0%,#ffd6e8 0,transparent 40%),radial-gradient(circle at 100% 30%,#d4e4ff 0,transparent 45%),radial-gradient(circle at 0% 100%,#d9f7e3 0,transparent 40%),var(--bg);background-attachment:fixed}
+.app{background:light-dark(rgba(255,255,255,.82),rgba(20,22,31,.9));backdrop-filter:blur(6px)}
+h1,h2,h3,.band,.card b,.top b{font-family:"Baloo 2",Nunito,sans-serif}
+.top{background:linear-gradient(100deg,#6b3df5,#e0457b 55%,#ff9f1c)}
+.top b{font-size:22px;letter-spacing:1px}
+.hero h1{font-size:clamp(40px,11vw,56px);background:linear-gradient(90deg,#6b3df5,#e0457b,#ff9f1c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.band{width:calc(100% - 28px);margin:10px 14px;border-radius:20px;box-shadow:0 6px 16px -6px rgba(60,30,120,.35);display:flex;align-items:center;gap:14px;text-align:left;font-size:17px;padding:14px 16px;transition:transform .15s}
+.band:hover{transform:translateY(-2px)}
+.band>.lbl{flex:1}.band{text-transform:none;font-size:18px}
+.band .ico{width:50px;height:50px;flex:none;border-radius:16px;background:rgba(255,255,255,.25);display:grid;place-items:center}
+.band .ico svg{width:34px;height:34px}
+.band.dk{background:linear-gradient(100deg,#2b2f5e,#4b2a7a);justify-content:center;text-align:center}
+.c1{background:linear-gradient(135deg,#4facfe,#00c6fb)}.c2{background:linear-gradient(135deg,#f857a6,#ff5858)}.c3{background:linear-gradient(135deg,#f7b733,#fc4a1a)}
+.c4{background:linear-gradient(135deg,#11998e,#38ef7d)}.c5{background:linear-gradient(135deg,#8e2de2,#c86dd7)}.c6{background:linear-gradient(135deg,#ff9a3c,#ffcc33)}
+.c1,.c2,.c3,.c4,.c5,.c6{color:#fff!important}
+.c1 small,.c2 small,.c3 small,.c4 small,.c5 small,.c6 small,.c1 span,.c2 span,.c3 span,.c4 span,.c5 span,.c6 span{color:rgba(255,255,255,.92)!important}
+.band .tick{color:#fff;background:rgba(0,0,0,.2);border-radius:99px;padding:0 8px}
+.box{background:var(--card);box-shadow:0 8px 24px -12px rgba(60,30,120,.3);border:0;border-radius:20px}
+.box h3{background:linear-gradient(100deg,#ede4ff,#ffe3ef);color:#2b2350}
+:root[data-theme=dark] .box h3{background:linear-gradient(100deg,#2f2550,#4a2440);color:#fff}
+.opt{border-top:2px solid rgba(255,255,255,.35)}
+.opt:hover{filter:brightness(1.07)}
+.opt.sel{outline:4px solid #fff;outline-offset:-6px;box-shadow:inset 0 0 0 99px rgba(0,0,0,.12)}
+.opt.right{background:linear-gradient(135deg,#11998e,#38ef7d)!important;color:#fff!important}.opt.wrong{background:linear-gradient(135deg,#ff5858,#f09819)!important;color:#fff!important}
+.chip{border-width:3px}.chip.on{border-color:#fff;box-shadow:0 0 0 3px #6b3df5}
+.card{border-radius:18px;box-shadow:0 6px 16px -8px rgba(60,30,120,.4);display:flex;flex-direction:column;gap:4px}
+.card svg{width:40px;height:40px}
+.note{background:linear-gradient(100deg,#6b3df5,#e0457b);font-size:16px}
+.btn{background:linear-gradient(100deg,#6b3df5,#e0457b);box-shadow:0 6px 14px -6px rgba(107,61,245,.6)}
+.btn.alt{background:linear-gradient(100deg,#ffd86f,#fc6262);color:#fff}
+.meter i{background:linear-gradient(90deg,#6b3df5,#e0457b,#ff9f1c)}
+.m .bar i{background:linear-gradient(90deg,#6b3df5,#e0457b)!important}
+.chathead{background:linear-gradient(100deg,#4facfe,#8e2de2)!important;color:#fff}.chathead span{color:rgba(255,255,255,.9)}
+.chathead .av{background:linear-gradient(135deg,#f857a6,#ff9f1c)!important;box-shadow:0 4px 10px rgba(0,0,0,.2)}
+.m.me{background:linear-gradient(135deg,#6b3df5,#e0457b)!important}
+.m.res{background:linear-gradient(160deg,#e9fff1,#efe6ff)!important;color:#1f2433;box-shadow:0 8px 20px -10px rgba(60,30,120,.4)}
+.qr button{color:#fff}
+.sec>h2,.sec h2{font-size:30px}
+.pic{display:block;margin:4px auto 8px;width:min(260px,70%);height:auto}
+.badge{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(100deg,#ffe3ef,#ede4ff);color:#4b2a7a;border-radius:99px;padding:6px 14px;font-weight:800;font-size:14px}
+.dstrip{display:flex;gap:8px;overflow-x:auto;padding:14px 2px 6px;scroll-snap-type:x mandatory}
+.dchip{flex:none;scroll-snap-align:start;width:58px;border:0;border-radius:16px;padding:8px 0;background:light-dark(#efeaff,#272b3d);color:var(--ink);cursor:pointer;font:inherit;display:grid;justify-items:center;min-height:60px}
+.dchip small{font-size:12px;font-weight:700;color:var(--soft)}.dchip b{font-family:"Baloo 2";font-size:22px;line-height:1}
+.dchip.on{background:linear-gradient(135deg,#6b3df5,#e0457b);color:#fff}.dchip.on small{color:#fff}
+.alertbar{display:block;border:0;font:800 15px Nunito;text-align:left;background:linear-gradient(100deg,#ff5858,#f09819);color:#fff;border-radius:16px;padding:12px 14px;margin:8px 0;cursor:pointer;animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 6px rgba(255,88,88,.2)}}
+.sitem{display:flex;gap:12px;align-items:center;background:var(--card);border-radius:18px;padding:12px;margin:10px 0;box-shadow:0 6px 18px -10px rgba(60,30,120,.4);border-left:6px solid #4facfe}
+.sitem.done{border-color:#38ef7d;opacity:.85}.sitem.done .sbody b{text-decoration:line-through}.sitem.missed{border-color:#ff5858;background:light-dark(#fff1f1,#3a2226)}.sitem.now{border-color:#ff9f1c;background:light-dark(#fff8e8,#3a3222)}
+.stime{font-family:"Baloo 2";font-weight:800;font-size:17px;white-space:nowrap;min-width:76px;line-height:1.1}.stime small{display:block;font:600 12px Nunito;color:var(--soft)}
+.sbody{flex:1}.sbody b{display:block}.sbody span{font-size:13px;color:var(--soft)}
+.spill{display:inline-block;font-style:normal;font-size:12px;font-weight:800;border-radius:99px;padding:2px 10px;margin-top:4px;background:light-dark(#eef3ff,#26304a);color:#3a5bd9}
+.spill.done{background:#dcfbe8;color:#0b7a45}.spill.missed{background:#ffe0e0;color:#c62828}.spill.now{background:#ffefcc;color:#a15c00}
+.sact{display:flex;flex-direction:column;gap:6px}.sbtn{width:42px;height:42px;border-radius:12px;border:0;cursor:pointer;font-size:18px;font-weight:800}
+.sbtn.ok{background:linear-gradient(135deg,#11998e,#38ef7d);color:#fff}.sbtn.del{background:light-dark(#f3f0f7,#2a2e40)}
+label small{display:block;font-weight:800;color:var(--soft);margin-bottom:4px}
+#toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,140%);max-width:min(92vw,480px);background:linear-gradient(100deg,#2b2f5e,#6b3df5);color:#fff;padding:14px 18px;border-radius:18px;box-shadow:0 12px 30px rgba(0,0,0,.3);z-index:20;transition:transform .3s;font-weight:600}
+#toast.show{transform:translate(-50%,0)}#toast.ok{background:linear-gradient(100deg,#11998e,#38ef7d)}
+.chat{display:flex;flex-direction:column;height:calc(100vh - 68px);height:calc(100dvh - 68px)}
+.chathead{display:flex;align-items:center;gap:12px;padding:12px 16px;background:var(--b1)}
+.chathead .av{width:44px;height:44px;border-radius:50%;background:var(--dark);color:#fff;display:grid;place-items:center;font-size:24px;flex:none}
+.chathead b{font-family:"Baloo 2";font-size:20px;display:block;line-height:1.1}.chathead span{font-size:13px;color:var(--soft)}
+.msgs{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;background:light-dark(#faf8f4,#171a25)}
+.m{max-width:85%;padding:10px 14px;border-radius:18px;line-height:1.45;white-space:pre-line}
+.m.bot{background:var(--card);border:1px solid light-dark(#e7e3dc,#2c3042);border-bottom-left-radius:4px;align-self:flex-start}
+.m.me{background:var(--dark);color:#fff;border-bottom-right-radius:4px;align-self:flex-end}
+.m.res{background:var(--b4);border:0;max-width:95%}
+.m .bar{height:8px;border-radius:9px;background:rgba(0,0,0,.08);margin:3px 0 7px;overflow:hidden}.m .bar i{display:block;height:100%;background:var(--acc)}
+.typing span{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--soft);margin:0 2px;animation:bl 1s infinite}
+.typing span:nth-child(2){animation-delay:.2s}.typing span:nth-child(3){animation-delay:.4s}
+@keyframes bl{50%{opacity:.25}}
+.qr{display:flex;flex-wrap:wrap;gap:8px;padding:10px 12px;border-top:1px solid light-dark(#e7e3dc,#2c3042)}
+.qr:empty{display:none}
+.qr button{border:0;border-radius:999px;padding:9px 14px;font:700 14px Nunito;color:var(--ink);cursor:pointer;min-height:42px;text-align:left}
+.send{display:flex;gap:8px;padding:10px 12px;background:var(--card);border-top:1px solid light-dark(#e7e3dc,#2c3042)}
+.send input{border-radius:999px}.send .btn{border-radius:999px;flex:none}
+.prog{font-size:12px;color:var(--soft)}
+@media(prefers-reduced-motion:no-preference){.screen{animation:in .35s ease}@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}}
+@media(max-width:400px){.hero h1{font-size:38px}.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="top"><b>BEYOND ME</b><button id="homeBtn" type="button">Home</button></div>
+  <main id="view"><div class="screen">
+ <div class="hero">
+  <svg class="pic" style="width:100%;max-width:440px" viewBox="0 0 440 230" aria-hidden="true">
+ <defs><lineargradient id="hs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6b3df5"></stop><stop offset=".55" stop-color="#e0457b"></stop><stop offset="1" stop-color="#ff9f1c"></stop></lineargradient>
+ <lineargradient id="hl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38ef7d"></stop><stop offset="1" stop-color="#11998e"></stop></lineargradient></defs>
+ <rect width="440" height="230" rx="28" fill="url(#hs)"></rect>
+ <g fill="#fff" opacity=".85"><circle cx="40" cy="40" r="2.5"></circle><circle cx="120" cy="25" r="2"></circle><circle cx="210" cy="45" r="2.5"></circle><circle cx="395" cy="30" r="2"></circle><circle cx="350" cy="70" r="1.8"></circle></g>
+ <circle cx="340" cy="92" r="40" fill="#ffd166"></circle><circle cx="340" cy="92" r="58" fill="#ffd166" opacity=".25"></circle>
+ <path d="M0 175 Q110 130 220 165 T440 150 V230 H0Z" fill="url(#hl)"></path>
+ <path d="M0 200 Q140 170 260 195 T440 190 V230 H0Z" fill="#0b8f6a" opacity=".55"></path>
+ <g transform="translate(268 30) rotate(30)"><path d="M0 0c12 9 15 24 9 42H-9C-15 24-12 9 0 0z" fill="#fff"></path><circle cy="18" r="5" fill="#4facfe"></circle><path d="M-9 42l-8 9 3-15M9 42l8 9-3-15" fill="#f857a6"></path><path d="M-5 44l5 14 5-14z" fill="#ffd166"></path></g>
+ <g transform="translate(70 92)"><circle cx="20" cy="14" r="14" fill="#3b2a55"></circle><circle cx="20" cy="18" r="11" fill="#f2c19c"></circle><circle cx="16" cy="18" r="1.6" fill="#3b2a55"></circle><circle cx="24" cy="18" r="1.6" fill="#3b2a55"></circle><path d="M16 23q4 3 8 0" stroke="#3b2a55" stroke-width="1.6" fill="none"></path>
+  <rect x="6" y="30" width="28" height="36" rx="12" fill="#4facfe"></rect><path d="M8 38l-14-18" stroke="#f2c19c" stroke-width="6" stroke-linecap="round"></path><path d="M32 38l10 12" stroke="#f2c19c" stroke-width="6" stroke-linecap="round"></path>
+  <rect x="10" y="64" width="8" height="18" rx="3" fill="#3b2a55"></rect><rect x="22" y="64" width="8" height="18" rx="3" fill="#3b2a55"></rect></g>
+ <g fill="#fff"><path d="M60 62l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"></path></g>
+ <g transform="translate(150 120)"><rect width="44" height="34" rx="6" fill="#fff"></rect><path d="M8 10h28M8 18h20M8 26h24" stroke="#c86dd7" stroke-width="3" stroke-linecap="round"></path></g>
+ <g transform="translate(210 98)" fill="#fff"><circle r="15" fill="#ff5858"></circle><path d="M-6 0l4 4 8-9" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"></path></g>
+ <text x="340" y="200" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="18" fill="#fff">Your future ✨</text>
+</svg>
+  <h1>BEYOND ME</h1>
+  <div class="tag">Unlock Your Unseen</div>
+  <h2>There is more to you than you have discovered.</h2>
+  <p>Explore your interests, unlock your talents, build confidence and explore the person you can become.</p>
+ </div>
+ 
+ <button class="band dk" data-go="discover">✨ Explore Yourself</button>
+ <button class="band c5" data-go="quiz"><span class="ico "><svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="18" fill="rgba(255,255,255,.2)"></circle><circle cx="24" cy="24" r="11"></circle><circle cx="24" cy="24" r="4" fill="#fff"></circle><path d="M24 24L40 8M34 8h6v6"></path></svg></span><span class="lbl">Career Quiz<small>12 questions decide your career</small></span></button>
+ <button class="band c1" data-go="bot"><span class="ico "><svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="15" width="30" height="24" rx="7" fill="rgba(255,255,255,.25)"></rect><circle cx="18" cy="27" r="3" fill="#fff"></circle><circle cx="30" cy="27" r="3" fill="#fff"></circle><path d="M24 15V8M20 34h8"></path><circle cx="24" cy="7" r="2" fill="#fff"></circle></svg></span><span class="lbl">Ask Career Buddy<small>Chat, solve questions, get your career</small></span></button>
+ <button class="band c3" data-go="career"><span class="ico "><svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 4c8 6 10 16 6 28H18C14 20 16 10 24 4z" fill="rgba(255,255,255,.25)"></path><circle cx="24" cy="18" r="4"></circle><path d="M18 32l-6 6 2-10M30 32l6 6-2-10M21 38l3 6 3-6"></path></svg></span><span class="lbl">Your World of Possibilities<small>Discover 20 exciting careers</small></span></button>
+ <button class="band c2" data-go="menu"><span class="ico "><svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="18" fill="rgba(255,255,255,.2)"></circle><path d="M31 17l-4 10-10 4 4-10z" fill="#fff"></path></svg></span><span class="lbl">Discover<small>Games, challenges and activities</small></span></button>
+ <button class="band c1" data-go="schedule"><span class="ico "><svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="18" fill="rgba(255,255,255,.25)"></circle><path d="M24 13v11l7 5"></path></svg></span><span class="lbl">My Schedule<small>Plan your day · get reminders</small></span></button>
+ <button class="band c4" data-go="growth"><span class="ico "><svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 42V20"></path><path d="M24 26c-10 0-14-6-14-14 9 0 14 5 14 14zM24 22c0-9 5-14 14-14 0 8-4 14-14 14z" fill="rgba(255,255,255,.3)"></path><path d="M14 42h20"></path></svg></span><span class="lbl">Growth Zone<small>Goals and daily tips</small></span></button>
+ <button class="band c6" data-go="report"><span class="ico "><svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="8" width="28" height="34" rx="4" fill="rgba(255,255,255,.25)"></rect><path d="M18 8V5h12v3M16 20h16M16 27h16M16 34h10"></path></svg></span><span class="lbl">My BeyondMe Report<small>All your results in one place</small></span></button>
+ <div class="note">Every little discovery brings you closer to your potential ✨</div></div></main>
+</div>
+<div class="dlg" id="dlg" role="dialog" aria-modal="true"><div id="dlgBody"></div></div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let S={name:'',cls:'Class 4-5',done:{},cq:null,sched:[],brain:{},quiz:{},real:{},creative:{},opinion:{},interests:[],strengths:{},goals:[]};
+try{const s=JSON.parse(localStorage.getItem('beyondme')||'null');if(s)S=Object.assign(S,s)}catch(e){}
+const save=()=>{try{localStorage.setItem('beyondme',JSON.stringify(S))}catch(e){}};
+const C=['c1','c2','c3','c4','c5','c6'];
+
+/* ---------- DATA ---------- */
+const CLUST={logic:'Logical Thinker',creative:'Creative Mind',people:'People Helper',leader:'Born Leader',nature:'Nature Explorer',active:'Action & Sports Star'};
+const CAREERS=[
+ {n:'Doctor',k:'people',s:'Biology, Chemistry',d:'Treats sick people and helps them stay healthy.',sk:'Care, patience, science'},
+ {n:'Teacher',k:'people',s:'Any subject you love',d:'Helps students learn and grow every day.',sk:'Explaining, kindness'},
+ {n:'Psychologist / Counsellor',k:'people',s:'Psychology, Biology',d:'Listens to people and helps them with feelings and choices.',sk:'Listening, empathy'},
+ {n:'Engineer',k:'logic',s:'Maths, Physics',d:'Designs machines, bridges, phones and much more.',sk:'Problem solving, maths'},
+ {n:'Software Developer',k:'logic',s:'Maths, Computer Science',d:'Writes code to build apps, games and websites.',sk:'Logic, patience'},
+ {n:'Scientist / Researcher',k:'logic',s:'Physics, Chemistry, Biology',d:'Asks big questions and finds answers with experiments.',sk:'Curiosity, observation'},
+ {n:'Chartered Accountant',k:'logic',s:'Maths, Accountancy',d:'Manages money, taxes and accounts of companies.',sk:'Numbers, honesty'},
+ {n:'Graphic Designer',k:'creative',s:'Art, Computer',d:'Makes posters, logos and app designs.',sk:'Colours, imagination'},
+ {n:'Architect',k:'creative',s:'Maths, Art, Physics',d:'Plans and designs houses and buildings.',sk:'Drawing, space sense'},
+ {n:'Writer / Journalist',k:'creative',s:'English, Hindi, Social Science',d:'Tells stories and reports news.',sk:'Words, curiosity'},
+ {n:'Musician / Artist',k:'creative',s:'Music, Fine Arts',d:'Creates songs, paintings and performances.',sk:'Practice, expression'},
+ {n:'Entrepreneur',k:'leader',s:'Business Studies, Economics',d:'Starts a business and solves people\'s problems.',sk:'Ideas, courage'},
+ {n:'IAS / Civil Services Officer',k:'leader',s:'Social Science, General Studies',d:'Runs government work in districts and states.',sk:'Leadership, service'},
+ {n:'Lawyer',k:'leader',s:'Political Science, English',d:'Fights for justice in courts.',sk:'Speaking, reasoning'},
+ {n:'Environmental Scientist',k:'nature',s:'Biology, Geography',d:'Protects forests, rivers and air.',sk:'Care for Earth'},
+ {n:'Veterinarian',k:'nature',s:'Biology, Chemistry',d:'Doctor for animals and pets.',sk:'Love for animals'},
+ {n:'Agricultural Scientist',k:'nature',s:'Biology, Chemistry',d:'Helps farmers grow better crops.',sk:'Patience, science'},
+ {n:'Sportsperson / Coach',k:'active',s:'Physical Education',d:'Plays and trains in sports at a high level.',sk:'Fitness, discipline'},
+ {n:'Defence Officer (Army/Navy/Air Force)',k:'active',s:'Any stream + NDA',d:'Protects the country with courage.',sk:'Bravery, teamwork'},
+ {n:'Pilot',k:'active',s:'Maths, Physics',d:'Flies aeroplanes safely around the world.',sk:'Focus, calm mind'}
+];
+const PUZZLES=[
+ {t:'Puzzle 1 — The Number Mystery',q:'I am a number. If you multiply me by 2 and add 6, the answer is 20. What number am I?',o:['5','7','8','10'],a:1,e:'7 × 2 = 14, and 14 + 6 = 20.'},
+ {t:'Puzzle 2 — The Missing Number',q:'Find the missing number: 2, 6, 12, 20, 30, ?',o:['36','40','42','44'],a:2,e:'The gaps grow by 2: +4, +6, +8, +10, +12 → 42.'},
+ {t:'Puzzle 3 — The Number Challenge',q:'I am an odd number. Remove one letter and I become even. What am I?',o:['7','11','9','5'],a:0,e:'SEVEN → remove S → EVEN!'},
+ {t:'Puzzle 4 — Think Smart',q:'A farmer has 15 sheep. All but 8 run away. How many sheep are left?',o:['7','8','15','0'],a:1,e:'"All but 8" means 8 stayed.'},
+ {t:'Puzzle 5 — Brain Teaser',q:'What comes next in this pattern? 1, 4, 9, 16, 25, ?',o:['30','35','36','49'],a:2,e:'These are squares: 6 × 6 = 36.'}
+];
+const REAL=[
+ {t:'Challenge 1: A Friend Needs Help',q:'Your classmate is sitting alone during lunch and looks upset. What would you do?',o:['I would sit with them and ask if they\'re okay.','I would invite them to join me.','I would give them space and check on them later.'],k:['people','people','people'],m:'Your thoughts matter! Kindness is a superpower.'},
+ {t:'Challenge 2: Teamwork',q:'Your team has a project due tomorrow, but one member hasn\'t finished their part. What would you do?',o:['Ask them if they need help.','Help the team make a plan.','Talk together and divide the remaining work.'],k:['people','leader','leader'],m:'Thoughtful teamwork can make a difference!'},
+ {t:'Challenge 3: Honest Choice',q:'You find a wallet with money on the school ground. What would you do?',o:['Give it to the teacher or principal.','Look inside for a name and return it myself.','Announce it in class so the owner can claim it.'],k:['leader','logic','people'],m:'Honesty builds trust — a skill every career needs.'},
+ {t:'Challenge 4: Save Our Planet',q:'Your school wastes a lot of paper and plastic. What would you do?',o:['Start a recycling corner in class.','Make posters to spread awareness.','Count the waste and show the numbers to the principal.'],k:['nature','creative','logic'],m:'Small actions create big change!'}
+];
+const CREATIVE=[
+ {t:'Invent Something!',q:'Imagine a gadget that would make school life easier. What is it called and what does it do?'},
+ {t:'Story Starter',q:'Finish this story: "One morning I woke up and found I could talk to animals…"'},
+ {t:'Design Your Dream School',q:'Describe 3 things your dream school would have.'},
+ {t:'Future Me',q:'Write a short letter to yourself 10 years from now. What are you doing?'}
+];
+/* ---------- CAREER QUIZ ENGINE: quiz answers decide the career ---------- */
+const DIM={math:'Maths',sci:'Science',bio:'Biology',lang:'Language',art:'Art & Design',tech:'Technology',people:'Helping People',leader:'Leadership',nature:'Nature',active:'Sports & Action'};
+const CQ=[
+ {q:'What is 25% of 80?',o:['15','20','25','40'],a:1,w:{math:2},why:'25% = ¼, and ¼ of 80 = 20'},
+ {q:'At sea level, water boils at…',o:['50 °C','90 °C','100 °C','120 °C'],a:2,w:{sci:2},why:'Water boils at 100 °C at sea level'},
+ {q:'Which organ pumps blood in our body?',o:['Lungs','Heart','Liver','Kidney'],a:1,w:{bio:2},why:'The heart pumps blood to the whole body'},
+ {q:'Choose the correct spelling:',o:['Recieve','Receive','Receeve','Riceive'],a:1,w:{lang:2},why:'Rule: "i before e, except after c" → Receive'},
+ {q:'If CAT = 3-1-20, then DOG = ?',o:['4-15-7','4-14-7','3-15-7','4-15-8'],a:0,w:{math:1,tech:1},why:'Letter positions: D=4, O=15, G=7'},
+ {q:'Which one is NOT a programming language?',o:['Python','Java','MS Excel','C++'],a:2,w:{tech:2},why:'Excel is a spreadsheet app, not a programming language'},
+ {q:'Which activity would you enjoy the most?',o:['Building a robot','Painting a wall mural','Caring for a sick pet','Captaining a team'],ow:[{tech:2,math:1},{art:2},{nature:2,bio:1},{leader:2,active:1}]},
+ {q:'What do you love to read or watch?',o:['How machines work','Stories and poems','Human body and health','Sports and adventure'],ow:[{sci:1,tech:1},{lang:2},{bio:2},{active:2}]},
+ {q:'In a group project, you usually…',o:['Do the calculations and data','Make it look beautiful','Present and speak','Help everyone get along'],ow:[{math:2},{art:2},{leader:1,lang:1},{people:2}]},
+ {q:'Your perfect weekend trip is to a…',o:['Science museum','Art or music workshop','Old-age home to volunteer','Forest trek'],ow:[{sci:2},{art:2},{people:2},{nature:2,active:1}]},
+ {q:'Which problem would you love to solve?',o:['Make faster computers and apps','Cure diseases','Stop pollution','Get justice for poor people'],ow:[{tech:2},{bio:2,people:1},{nature:2,sci:1},{leader:2,lang:1}]},
+ {q:'Which word describes you best?',o:['Calm and focused','Imaginative','Caring','Brave and energetic'],ow:[{math:1,sci:1},{art:2},{people:2},{active:2}]}
+];
+const CW={'Doctor':{bio:3,sci:1,people:2},'Teacher':{lang:2,people:3,leader:1},'Psychologist / Counsellor':{people:3,bio:1,lang:1},
+ 'Engineer':{math:3,sci:2,tech:1},'Software Developer':{tech:3,math:2},'Scientist / Researcher':{sci:3,math:1,bio:1},'Chartered Accountant':{math:3,leader:1},
+ 'Graphic Designer':{art:3,tech:1},'Architect':{art:2,math:2,sci:1},'Writer / Journalist':{lang:3,art:1},'Musician / Artist':{art:3,lang:1},
+ 'Entrepreneur':{leader:3,math:1,people:1},'IAS / Civil Services Officer':{leader:3,lang:1,people:1},'Lawyer':{lang:2,leader:2},
+ 'Environmental Scientist':{nature:3,sci:2},'Veterinarian':{bio:2,nature:3},'Agricultural Scientist':{nature:2,bio:2,sci:1},
+ 'Sportsperson / Coach':{active:3,leader:1},'Defence Officer (Army/Navy/Air Force)':{active:3,leader:2},'Pilot':{active:2,math:1,sci:1,tech:1}};
+const DMAX=(()=>{const m={};CQ.forEach(q=>{(q.ow||[q.w]).forEach(w=>{for(const d in w)m[d]=Math.max(m[d]||0,0)});const best={};(q.ow||[q.w]).forEach(w=>{for(const d in w)best[d]=Math.max(best[d]||0,w[d])});for(const d in best)m[d]+=best[d]});return m})();
+function decideCareer(ans){const s={};let right=0;
+ CQ.forEach((q,i)=>{const v=ans[i];if(v==null)return;let w={};if(q.ow)w=q.ow[v];else if(v===q.a){w=q.w;right++}for(const d in w)s[d]=(s[d]||0)+w[d]});
+ const n={};for(const d in DMAX)n[d]=(s[d]||0)/DMAX[d];
+ const list=CAREERS.map(c=>{const w=CW[c.n];let a=0,b=0;for(const d in w){a+=w[d]*n[d];b+=w[d]}return {c,p:Math.round(a/b*100)}}).sort((x,y)=>y.p-x.p);
+ const dims=Object.entries(n).sort((x,y)=>y[1]-x[1]).filter(x=>x[1]>0).slice(0,3).map(x=>DIM[x[0]]);
+ return {best:list[0],list,dims,right,apt:CQ.filter(q=>!q.ow).length}}
+const L4=['A','B','C','D'];
+const OPINION=['I enjoy working in a team more than alone.','I like trying new things even if they are hard.','I feel happy when I help someone.','I like to plan before I start work.','Mistakes help me learn.','I like being on stage or speaking in front of class.'];
+const INTERESTS=[['Solving puzzles','logic'],['Science experiments','logic'],['Computers & coding','logic'],['Drawing & painting','creative'],['Music & dance','creative'],['Writing stories','creative'],['Helping friends','people'],['Teaching others','people'],['Leading a team','leader'],['Debates & speaking','leader'],['Selling / business ideas','leader'],['Animals & pets','nature'],['Plants & gardening','nature'],['Outdoor sports','active'],['Adventure & travel','active'],['Fitness & yoga','active']];
+const STRENGTH=[['I can solve maths problems easily.','logic'],['I ask "why" and "how" a lot.','logic'],['I often get new and different ideas.','creative'],['I love making things with my hands.','creative'],['Friends come to me when they are sad.','people'],['I can understand how others feel.','people'],['I like to take charge in group work.','leader'],['I can convince people with my words.','leader'],['I feel calm and happy in nature.','nature'],['I care about animals and plants.','nature'],['I love running, games and sports.','active'],['I stay strong even when I am tired.','active']];
+const TIPS=['Read for 15 minutes every day — it grows your mind.','Try one new thing this week: a hobby, a game or a dish.','Write down 3 things you are thankful for tonight.','Ask a family member about their job and what they love in it.','Practice speaking in front of a mirror for 2 minutes.','Break big homework into small steps.','Sleep well — a rested brain learns faster.'];
+
+/* ---------- SCORING ---------- */
+function scores(){
+ const sc={logic:0,creative:0,people:0,leader:0,nature:0,active:0};
+ S.interests.forEach(i=>{const f=INTERESTS.find(x=>x[0]===i);if(f)sc[f[1]]+=2});
+ STRENGTH.forEach((s,i)=>{const v=S.strengths[i];if(v!=null)sc[s[1]]+=v});
+ REAL.forEach((r,i)=>{const v=S.real[i];if(v&&v.c!=null&&r.k[v.c])sc[r.k[v.c]]+=1});
+ if(S.bot&&S.bot.sc)for(const k in sc)sc[k]+=S.bot.sc[k]||0;
+ return sc;
+}
+
+/* ---------- CAREER BUDDY CHATBOT ---------- */
+const KEYS={logic:['math','science','computer','code','coding','puzzle','engineer','tech','robot','number','physics','chemistry','experiment','scientist','logic'],
+ creative:['draw','paint','art','music','sing','dance','write','story','design','craft','act','film','photo','creative','poem'],
+ people:['help','teach','friend','doctor','nurse','care','listen','kind','people','talk','teacher','counsel'],
+ leader:['lead','business','money','debate','speech','manage','boss','ias','lawyer','politic','captain','organise','organize','sell'],
+ nature:['animal','plant','tree','nature','garden','pet','earth','forest','farm','bird','environment','river'],
+ active:['sport','cricket','football','run','game','play','army','police','fit','gym','yoga','pilot','adventure','travel','kabaddi']};
+const NEXT={
+ 'Class 4-5':{_:'Keep exploring! Join school clubs, read story books and try new hobbies. Your interests will grow with you. 🌱'},
+ 'Class 6-8':{logic:'Try Maths & Science Olympiads and a basic coding course.',creative:'Join the art, music or writing club and build a small portfolio.',people:'Volunteer to help juniors and join the school\'s helping club.',leader:'Become class monitor and join debates.',nature:'Join the eco-club, start a small garden or bird-watching diary.',active:'Pick one sport and practise regularly. Join NCC/Scouts.'},
+ 'Class 9-10':{logic:'Stream idea for Class 11: Science (PCM) or Commerce with Maths.',creative:'Stream idea: Humanities or any stream + Fine Arts/Design.',people:'Stream idea: Science (PCB) or Humanities with Psychology.',leader:'Stream idea: Commerce or Humanities (Political Science, Economics).',nature:'Stream idea: Science (PCB) with Biology.',active:'Any stream works — keep fitness strong and play at district/state level.'},
+ 'Class 11-12':{logic:'Exams to know: JEE, CUET, CA Foundation, BCA entrances.',creative:'Exams to know: NID DAT, NIFT, UCEED, NATA.',people:'Exams to know: NEET, CUET (Psychology, B.Ed later).',leader:'Exams to know: CLAT, IPMAT, CUET, later UPSC.',nature:'Exams to know: NEET (BVSc), ICAR AIEEA, CUET.',active:'Exams to know: NDA, CDS later, sports quotas, B.P.Ed.'}};
+let B={step:-1,ans:{},wait:null};
+function addMsg(html,who='bot',extra=''){const el=document.createElement('div');el.className='m '+who+' '+extra;el.innerHTML=html;$('#msgs').appendChild(el);el.scrollIntoView({block:'end',behavior:'smooth'});return el}
+function botSay(html,chips,extra){const box=$('#msgs');if(!box)return;$('#qrBox').innerHTML='';const t=addMsg('<span class="typing"><span></span><span></span><span></span></span>');
+ return new Promise(r=>setTimeout(()=>{t.remove();if(!$('#msgs'))return;addMsg(html,'bot',extra);setChips(chips||[]);r()},550))}
+function setChips(c){$('#qrBox').innerHTML=c.map((x,i)=>`<button class="${C[i%6]}" data-chip="${esc(x)}">${esc(x)}</button>`).join('')}
+async function botStart(){B={step:-1,ans:{},wait:null};
+ await botSay(`Hi${S.name?' '+esc(S.name):''}! 👋 I am <b>Career Buddy</b>.\nI will ask you <b>12 quiz questions</b> — 6 to solve and 6 about you. Based on your answers I will <b>decide your best career</b>! 🎯`);
+ if(!S.name){await botSay('First, what is your name?');B.wait='name';return}
+ await botSay('Ready to start?',['Yes, let\'s go! 🚀']);B.wait='ready'}
+async function askQ(){B.step++;const q=CQ[B.step];B.wait='q';
+ await botSay(`<span class="prog">Question ${B.step+1} of ${CQ.length}${q.ow?' · About you':' · Solve it!'}</span>\n${q.q}`,q.o.map((o,j)=>L4[j]+'. '+o))}
+async function answerQ(txt){const q=CQ[B.step];const T=txt.trim().toLowerCase();let v=-1;
+ const m=T.match(/^([abcd1-4])(\.|\)|\s|$)/);if(m)v='abcd'.includes(m[1])?'abcd'.indexOf(m[1]):+m[1]-1;
+ if(v<0)v=q.o.findIndex(o=>T.includes(o.toLowerCase())||o.toLowerCase().includes(T)&&T.length>2);
+ if(v<0){await botSay('Hmm, I didn\'t get that 🤔 Tap an option or type A, B, C or D.',q.o.map((o,j)=>L4[j]+'. '+o));return}
+ B.ans[B.step]=v;
+ if(!q.ow)await botSay(v===q.a?'✅ Correct! '+q.why:'❌ Oops! Answer is '+L4[q.a]+'. '+q.why);
+ else await botSay(['Nice choice! 👍','Interesting! 😊','Got it! ✨','Love that! 💖','Great! 🙌'][B.step%5]);
+ if(B.step<CQ.length-1)askQ();else botResult()}
+async function botResult(){B.wait='done';const R=decideCareer(B.ans),b=R.best.c;
+ S.cq={ans:B.ans,best:b.n};S.bot={sc:{[b.k]:4},top:[b.k]};S.done.bot=true;S.done.quiz=true;save();
+ await botSay(`🎉 Quiz complete! You solved <b>${R.right} of ${R.apt}</b> puzzles.\nCalculating your career… 🔍`);
+ const nx=NEXT[S.cls]||NEXT['Class 4-5'],others=R.list.slice(1,4);
+ await botSay(`<b>🎯 Your Career: ${b.n}</b>\n<b>${R.best.p}% match</b> based on your quiz answers.\n\n<b>Why?</b> You scored high in ${R.dims.join(', ')}.\n📘 <b>Subjects:</b> ${b.s}\n💪 <b>Skills:</b> ${b.sk}\n\n<b>Other good matches:</b>\n${others.map(o=>`${o.c.n} — ${o.p}%<div class="bar"><i style="width:${o.p}%"></i></div>`).join('')}<b>Your next step (${esc(S.cls)}):</b>\n${nx._||nx[b.k]}`,null,'res');
+ await botSay('Type any career name (like "pilot") to know more, or tap below. 💬',[...others.map(o=>'Tell me about '+o.c.n),'See my report','Start again'])}
+async function freeChat(txt){const L=txt.toLowerCase();
+ if(/start again|restart|again|retry/.test(L)){$('#msgs').innerHTML='';botStart();return}
+ if(/report/.test(L)){go('report');return}
+ const c=CAREERS.find(c=>L.includes(c.n.toLowerCase())||c.n.toLowerCase().split(/[ /()]+/).some(w=>w.length>3&&L.includes(w)));
+ const chips=['See my report','Start again'];
+ if(c){await botSay(`<b>${c.n}</b> (${CLUST[c.k]})\n${c.d}\n📘 <b>Subjects:</b> ${c.s}\n💪 <b>Skills:</b> ${c.sk}`,chips);return}
+ const k=Object.keys(KEYS).find(k=>KEYS[k].some(w=>L.includes(w)));
+ if(k){await botSay(`Sounds like you have a <b>${CLUST[k]}</b> side! Careers to explore:\n${CAREERS.filter(x=>x.k===k).map(x=>'• '+x.n).join('\n')}`,CAREERS.filter(x=>x.k===k).slice(0,3).map(x=>'Tell me about '+x.n).concat(chips));return}
+ if(/^(hi|hello|hey|namaste)/.test(L)){await botSay('Hello! 😊 Ask me about any career, or tap "Start again" to take the quiz again.',chips);return}
+ if(/thank/.test(L)){await botSay('You\'re welcome! Keep discovering yourself 🌟',chips);return}
+ await botSay('I am still learning 🤖 Try typing a career (like "engineer") or something you love (like "drawing" or "animals").',chips)}
+async function botInput(txt){txt=txt.trim();if(!txt)return;addMsg(esc(txt),'me');$('#qrBox').innerHTML='';
+ if(B.wait==='name'){S.name=txt.slice(0,30);save();await botSay(`Nice to meet you, ${esc(S.name)}! 😊 Ready to start?`,['Yes, let\'s go! 🚀']);B.wait='ready';return}
+ if(B.wait==='ready'){askQ();return}
+ if(B.wait==='q'){answerQ(txt);return}
+ freeChat(txt)}
+const top=sc=>Object.entries(sc).sort((a,b)=>b[1]-a[1]);
+
+/* ---------- ICONS (inline images) ---------- */
+const SV=(b)=>`<svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${b}</svg>`;
+const IC={
+ brain:SV('<path d="M18 8a7 7 0 0 0-7 7 7 7 0 0 0-3 12 7 7 0 0 0 6 11 6 6 0 0 0 10 2V10a6 6 0 0 0-6-2z" fill="rgba(255,255,255,.25)"/><path d="M30 8a7 7 0 0 1 7 7 7 7 0 0 1 3 12 7 7 0 0 1-6 11 6 6 0 0 1-10 2V10a6 6 0 0 1 6-2z" fill="rgba(255,255,255,.25)"/>'),
+ palette:SV('<path d="M24 6C13 6 5 14 5 24s8 18 17 18c3 0 4-2 3-4-1-3 1-5 4-5h5c5 0 9-4 9-9C43 13 34 6 24 6z" fill="rgba(255,255,255,.25)"/><circle cx="15" cy="22" r="2.5" fill="#fff"/><circle cx="21" cy="14" r="2.5" fill="#fff"/><circle cx="31" cy="14" r="2.5" fill="#fff"/><circle cx="36" cy="22" r="2.5" fill="#fff"/>'),
+ globe:SV('<circle cx="24" cy="24" r="18" fill="rgba(255,255,255,.25)"/><path d="M6 24h36M24 6c6 6 6 30 0 36M24 6c-6 6-6 30 0 36"/>'),
+ rocket:SV('<path d="M24 4c8 6 10 16 6 28H18C14 20 16 10 24 4z" fill="rgba(255,255,255,.25)"/><circle cx="24" cy="18" r="4"/><path d="M18 32l-6 6 2-10M30 32l6 6-2-10M21 38l3 6 3-6"/>'),
+ target:SV('<circle cx="24" cy="24" r="18" fill="rgba(255,255,255,.2)"/><circle cx="24" cy="24" r="11"/><circle cx="24" cy="24" r="4" fill="#fff"/><path d="M24 24L40 8M34 8h6v6"/>'),
+ chat:SV('<path d="M8 10h32v22H20l-9 8v-8H8z" fill="rgba(255,255,255,.25)"/><path d="M16 20h16M16 26h10"/>'),
+ heart:SV('<path d="M24 41S6 30 6 17a9 9 0 0 1 18-3 9 9 0 0 1 18 3c0 13-18 24-18 24z" fill="rgba(255,255,255,.3)"/>'),
+ star:SV('<path d="M24 5l5.6 12 13 1.5-9.7 8.8 2.7 12.9L24 33.6 12.4 40.2l2.7-12.9-9.7-8.8 13-1.5z" fill="rgba(255,255,255,.3)"/>'),
+ robot:SV('<rect x="9" y="15" width="30" height="24" rx="7" fill="rgba(255,255,255,.25)"/><circle cx="18" cy="27" r="3" fill="#fff"/><circle cx="30" cy="27" r="3" fill="#fff"/><path d="M24 15V8M20 34h8"/><circle cx="24" cy="7" r="2" fill="#fff"/>'),
+ plant:SV('<path d="M24 42V20"/><path d="M24 26c-10 0-14-6-14-14 9 0 14 5 14 14zM24 22c0-9 5-14 14-14 0 8-4 14-14 14z" fill="rgba(255,255,255,.3)"/><path d="M14 42h20"/>'),
+ report:SV('<rect x="10" y="8" width="28" height="34" rx="4" fill="rgba(255,255,255,.25)"/><path d="M18 8V5h12v3M16 20h16M16 27h16M16 34h10"/>'),
+ compass:SV('<circle cx="24" cy="24" r="18" fill="rgba(255,255,255,.2)"/><path d="M31 17l-4 10-10 4 4-10z" fill="#fff"/>'),
+ logic:SV('<circle cx="24" cy="24" r="4" fill="#fff"/><ellipse cx="24" cy="24" rx="19" ry="7"/><ellipse cx="24" cy="24" rx="19" ry="7" transform="rotate(60 24 24)"/><ellipse cx="24" cy="24" rx="19" ry="7" transform="rotate(120 24 24)"/>'),
+ creative:'',people:'',leader:SV('<path d="M12 42V6"/><path d="M12 8h24l-5 8 5 8H12" fill="rgba(255,255,255,.3)"/>'),
+ nature:SV('<path d="M10 38C10 18 24 8 40 8c0 18-12 30-30 30z" fill="rgba(255,255,255,.3)"/><path d="M10 38L30 18"/>'),
+ active:SV('<path d="M15 6h18v12a9 9 0 0 1-18 0z" fill="rgba(255,255,255,.3)"/><path d="M15 10H8a7 7 0 0 0 7 9M33 10h7a7 7 0 0 1-7 9M24 27v8M16 42h16l-2-7H18z"/>')};
+IC.creative=IC.palette;IC.people=IC.heart;
+const ico=(k,cls='')=>`<span class="ico ${cls}">${IC[k]||''}</span>`;
+const bandB=(go,c,icon,label,sub='',done=false)=>`<button class="band ${c}" data-go="${go}">${ico(icon)}<span class="lbl">${label}${sub?'<small>'+sub+'</small>':''}</span>${done?'<span class="tick">✔</span>':''}</button>`;
+const HERO=`<svg class="pic" style="width:100%;max-width:440px" viewBox="0 0 440 230" aria-hidden="true">
+ <defs><linearGradient id="hs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6b3df5"/><stop offset=".55" stop-color="#e0457b"/><stop offset="1" stop-color="#ff9f1c"/></linearGradient>
+ <linearGradient id="hl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38ef7d"/><stop offset="1" stop-color="#11998e"/></linearGradient></defs>
+ <rect width="440" height="230" rx="28" fill="url(#hs)"/>
+ <g fill="#fff" opacity=".85"><circle cx="40" cy="40" r="2.5"/><circle cx="120" cy="25" r="2"/><circle cx="210" cy="45" r="2.5"/><circle cx="395" cy="30" r="2"/><circle cx="350" cy="70" r="1.8"/></g>
+ <circle cx="340" cy="92" r="40" fill="#ffd166"/><circle cx="340" cy="92" r="58" fill="#ffd166" opacity=".25"/>
+ <path d="M0 175 Q110 130 220 165 T440 150 V230 H0Z" fill="url(#hl)"/>
+ <path d="M0 200 Q140 170 260 195 T440 190 V230 H0Z" fill="#0b8f6a" opacity=".55"/>
+ <g transform="translate(268 30) rotate(30)"><path d="M0 0c12 9 15 24 9 42H-9C-15 24-12 9 0 0z" fill="#fff"/><circle cy="18" r="5" fill="#4facfe"/><path d="M-9 42l-8 9 3-15M9 42l8 9-3-15" fill="#f857a6"/><path d="M-5 44l5 14 5-14z" fill="#ffd166"/></g>
+ <g transform="translate(70 92)"><circle cx="20" cy="14" r="14" fill="#3b2a55"/><circle cx="20" cy="18" r="11" fill="#f2c19c"/><circle cx="16" cy="18" r="1.6" fill="#3b2a55"/><circle cx="24" cy="18" r="1.6" fill="#3b2a55"/><path d="M16 23q4 3 8 0" stroke="#3b2a55" stroke-width="1.6" fill="none"/>
+  <rect x="6" y="30" width="28" height="36" rx="12" fill="#4facfe"/><path d="M8 38l-14-18" stroke="#f2c19c" stroke-width="6" stroke-linecap="round"/><path d="M32 38l10 12" stroke="#f2c19c" stroke-width="6" stroke-linecap="round"/>
+  <rect x="10" y="64" width="8" height="18" rx="3" fill="#3b2a55"/><rect x="22" y="64" width="8" height="18" rx="3" fill="#3b2a55"/></g>
+ <g fill="#fff"><path d="M60 62l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></g>
+ <g transform="translate(150 120)"><rect width="44" height="34" rx="6" fill="#fff"/><path d="M8 10h28M8 18h20M8 26h24" stroke="#c86dd7" stroke-width="3" stroke-linecap="round"/></g>
+ <g transform="translate(210 98)" fill="#fff"><circle r="15" fill="#ff5858"/><path d="M-6 0l4 4 8-9" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+ <text x="340" y="200" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="18" fill="#fff">Your future ✨</text>
+</svg>`;
+const BIG=(k)=>`<div style="width:110px;height:110px;margin:0 auto 6px;border-radius:32px;display:grid;place-items:center" class="${({logic:'c1',creative:'c5',people:'c2',leader:'c3',nature:'c4',active:'c6'})[k]}"><span style="width:70px;height:70px;display:block">${IC[k]}</span></div>`;
+
+/* ---------- SCREENS ---------- */
+const V=$('#view');
+const back=(to='menu')=>`<button class="band dk" data-go="${to}">⬅ Back</button>`;
+const set=(h)=>{V.innerHTML='<div class="screen">'+h+'</div>';window.scrollTo(0,0)};
+
+const R={
+home(){set(`
+ <div class="hero">
+  ${HERO}
+  <h1>BEYOND ME</h1>
+  <div class="tag">Unlock Your Unseen</div>
+  <h2>There is more to you than you have discovered.</h2>
+  <p>Explore your interests, unlock your talents, build confidence and explore the person you can become.</p>
+ </div>
+ ${missedToday().length?`<button class="alertbar" data-go="schedule" style="width:calc(100% - 28px);margin:6px 14px">⚠️ ${missedToday().length} task(s) not completed today — tap to see</button>`:''}
+ <button class="band dk" data-go="discover">✨ Explore Yourself</button>
+ ${bandB('quiz','c5','target','Career Quiz','12 questions decide your career')}
+ ${bandB('bot','c1','robot','Ask Career Buddy','Chat, solve questions, get your career')}
+ ${bandB('career','c3','rocket','Your World of Possibilities','Discover 20 exciting careers')}
+ ${bandB('menu','c2','compass','Discover','Games, challenges and activities')}
+ ${bandB('schedule','c1','clock','My Schedule','Plan your day · get reminders')}
+ ${bandB('growth','c4','plant','Growth Zone','Goals and daily tips')}
+ ${bandB('report','c6','report','My BeyondMe Report','All your results in one place')}
+ <div class="note">Every little discovery brings you closer to your potential ✨</div>`)},
+
+discover(){set(`
+ <div class="sec" style="text-align:center"><h2>✨ Discover Yourself</h2>
+ <p class="lead">A little journey to explore who you are, what you love and what makes you unique. 🖤</p></div>
+ <div class="band c2">Let's personalise your journey</div>
+ <div class="pad c1"><label for="nm"><b>Your name</b></label><input id="nm" value="${esc(S.name)}" placeholder="Type your name"></div>
+ <div class="pad c3"><label for="cls"><b>Your class</b></label><select id="cls">${['Class 4-5','Class 6-8','Class 9-10','Class 11-12'].map(c=>`<option ${c===S.cls?'selected':''}>${c}</option>`).join('')}</select></div>
+ <button class="band dk" id="startBtn">Start Exploring</button>
+ ${back('home')}`);
+ $('#startBtn').onclick=()=>{S.name=$('#nm').value.trim();S.cls=$('#cls').value;save();go('menu')}},
+
+bot(){V.innerHTML=`<div class="chat"><div class="chathead"><div class="av c5" aria-hidden="true" style="padding:6px">${IC.robot}</div><div><b>Career Buddy</b><span>Solve questions · get your career match</span></div>
+ <button class="btn alt" data-go="menu" style="margin-left:auto">Back</button></div>
+ <div class="msgs" id="msgs" aria-live="polite"></div><div class="qr" id="qrBox"></div>
+ <form class="send" id="sendF"><input id="chatIn" placeholder="Type a message…" autocomplete="off" aria-label="Message"><button class="btn" type="submit">Send</button></form></div>`;
+ $('#sendF').onsubmit=e=>{e.preventDefault();const v=$('#chatIn').value;$('#chatIn').value='';botInput(v)};botStart()},
+
+menu(){const items=[['brain','Brain Games','brain'],['creative','Creative Challenges','palette'],['real','Real-Life Challenges','globe'],['career','Career World','rocket'],['quiz','Career Quiz','target'],['opinion','My Opinion','chat'],['interests','Explore My Interests','heart'],['strengths','Find My Hidden Strengths','star'],['schedule','My Schedule','clock']];
+ const n=items.filter(i=>S.done[i[0]]).length;
+ set(`<div class="sec" style="text-align:center"><h2>🎮 Let's Play & Discover</h2>
+ <p class="lead">${S.name?'Hi '+esc(S.name)+'! ':''}${esc(S.cls)} · ${n} of ${items.length} activities done</p>
+ <div class="meter"><i style="width:${n/items.length*100}%"></i></div></div>
+ ${items.map((it,i)=>bandB(it[0],C[i%6],it[2],it[1],'',S.done[it[0]])).join('')}
+ ${bandB('bot','c6','robot','Chat with Career Buddy','',!!(S.bot&&S.bot.top))}
+ <button class="band dk" data-go="report">📋 See My Report</button>
+ <div class="note">Every little discovery brings you closer to your potential ✨</div>
+ ${back('home')}`)},
+
+brain(){set(`<div class="sec"><h2>🧠 Brain Games</h2><p class="lead">Tap an answer. Think carefully — you get one try!</p>
+ ${PUZZLES.map((p,i)=>`<div class="box"><h3>🧩 ${p.t}</h3><div class="q">${p.q}</div>
+  ${p.o.map((o,j)=>`<button class="opt ${C[j]}" data-pz="${i}" data-o="${j}">${o}</button>`).join('')}
+  <div class="fb" id="pf${i}">Your answer will appear here!</div></div>`).join('')}
+ <div class="box"><div class="fb" id="pscore"></div></div></div>${back()}`);
+ PUZZLES.forEach((p,i)=>{if(S.brain[i]!=null)markPz(i)});scorePz()},
+
+creative(){set(`<div class="sec"><h2>🎨 Creative Challenges</h2><p class="lead">There are no wrong answers — let your imagination fly!</p>
+ ${CREATIVE.map((c,i)=>`<div class="box"><h3 class="${C[i]}" style="background:none">${c.t}</h3><div class="q">${c.q}</div>
+ <div class="pad"><textarea data-cr="${i}" placeholder="Write your idea here…">${esc(S.creative[i]||'')}</textarea></div></div>`).join('')}
+ <button class="btn" id="crSave" style="width:100%">✨ Save My Ideas</button><div class="fb" id="crMsg"></div></div>${back()}`);
+ $('#crSave').onclick=()=>{document.querySelectorAll('[data-cr]').forEach(t=>S.creative[t.dataset.cr]=t.value);S.done.creative=Object.values(S.creative).some(v=>v.trim());save();$('#crMsg').textContent='Saved! Your creativity is amazing 🌟'}},
+
+real(){set(`<div class="sec"><h2>🌍 Real-Life Challenges</h2><p class="lead">Real-life situations, thoughtful choices! Explore how you might respond to everyday challenges ✨</p>
+ ${REAL.map((r,i)=>{const v=S.real[i]||{};return `<div class="box"><h3>🤝 ${r.t}</h3><div class="q">${r.q}</div>
+ ${r.o.map((o,j)=>`<button class="opt ${C[j]} ${v.c===j?'sel':''}" data-rc="${i}" data-o="${j}">${o}</button>`).join('')}
+ <div class="pad c4"><textarea data-own="${i}" placeholder="✍ Add your own choice…">${esc(v.own||'')}</textarea></div>
+ <button class="band dk" data-rs="${i}">✨ Submit My Choice</button><div class="fb" id="rf${i}">${v.sub?r.m:''}</div></div>`}).join('')}</div>${back()}`)},
+
+career(){const groups=Object.keys(CLUST);set(`<div class="sec"><h2>🚀 Career World</h2><p class="lead">Your world of possibilities. Tap any career to learn more.</p>
+ ${groups.map((g,gi)=>`<h3 style="margin:16px 0 8px">${CLUST[g]}</h3><div class="grid">${CAREERS.map((c,i)=>c.k===g?`<button class="card ${C[gi]}" data-cv="${i}">${IC[c.k]}<b>${c.n}</b><span>${c.d}</span></button>`:'').join('')}</div>`).join('')}</div>${back()}`);
+ S.done.career=true;save()},
+
+quiz(){if(S.cq&&S.cq.best&&Object.keys(S.cq.ans||{}).length===CQ.length){quizResult();return}
+ if(!S.quiz||typeof S.quiz.step!=='number')S.quiz={step:0,ans:{}};const st=S.quiz.step,q=CQ[st],v=S.quiz.ans[st];
+ set(`<div class="sec"><h2>🎯 Career Quiz</h2><p class="lead">Answer ${CQ.length} questions — your answers decide your career!</p>
+ <div class="row"><span>Question ${st+1} of ${CQ.length}</span><span>${q.ow?'About you':'Solve it!'}</span></div><div class="meter"><i style="width:${st/CQ.length*100}%"></i></div>
+ <div class="box" style="margin-top:16px"><div class="q c5">Q${st+1}. ${q.q}</div>
+ ${q.o.map((o,j)=>`<button class="opt ${C[j]} ${v===j?'sel':''} ${v!=null&&!q.ow?(j===q.a?'right':j===v?'wrong':''):''}" data-cq="${j}" ${v!=null&&!q.ow?'disabled':''}>${L4[j]}. ${o}</button>`).join('')}
+ <div class="fb" id="cqf" style="color:${v===q.a?'var(--ok)':'var(--no)'}">${v!=null&&!q.ow?(v===q.a?'✅ Correct! ':'❌ Oops! ')+q.why:''}</div></div>
+ <div style="display:flex;gap:10px">${st>0?'<button class="btn alt" data-cqnav="-1">⬅ Previous</button>':''}<button class="btn" data-cqnav="1" style="flex:1" ${v==null?'disabled style="flex:1;opacity:.5"':''}>${st===CQ.length-1?'🎯 Show My Career':'Next ➡'}</button></div></div>${back()}`)},
+
+opinion(){const L=['Agree','Not sure','Disagree'];set(`<div class="sec"><h2>💭 My Opinion</h2><p class="lead">Tell us what you think. Your opinion matters!</p>
+ ${OPINION.map((q,i)=>`<div class="box"><div class="q ${C[i%6]}">${q}</div><div class="scale">${L.map((l,j)=>`<button class="opt ${S.opinion[i]===j?'sel':''}" data-op="${i}" data-o="${j}">${l}</button>`).join('')}</div></div>`).join('')}
+ <div class="fb" id="opMsg"></div></div>${back()}`)},
+
+interests(){set(`<div class="sec"><h2>💖 Explore My Interests</h2><p class="lead">Tap everything you enjoy. Pick as many as you like!</p>
+ <div class="chips">${INTERESTS.map((it,i)=>`<button class="chip ${C[i%6]} ${S.interests.includes(it[0])?'on':''}" data-in="${i}">${S.interests.includes(it[0])?'✔ ':''}${it[0]}</button>`).join('')}</div>
+ <div id="inRes" style="margin-top:18px"></div></div>${back()}`);inRes()},
+
+strengths(){const L=[['Yes',2],['Sometimes',1],['Not really',0]];set(`<div class="sec"><h2>⭐ Find My Hidden Strengths</h2><p class="lead">Answer honestly — every answer is a good answer.</p>
+ ${STRENGTH.map((s,i)=>`<div class="box"><div class="q ${C[i%6]}">${s[0]}</div><div class="scale">${L.map(l=>`<button class="opt ${S.strengths[i]===l[1]?'sel':''}" data-st="${i}" data-v="${l[1]}">${l[0]}</button>`).join('')}</div></div>`).join('')}
+ <div id="stRes"></div></div>${back()}`);stRes()},
+
+growth(){const tip=TIPS[new Date().getDate()%TIPS.length];set(`<div class="sec"><h2>🌱 Growth Zone</h2><p class="lead">Small steps every day make a big future.</p>
+ <div class="box"><h3 class="c4" style="background:none">💡 Tip of the Day</h3><div class="q">${tip}</div></div>
+ <div class="box"><h3>🎯 My Goals</h3><div class="pad" style="display:flex;gap:8px"><input id="gIn" placeholder="e.g. Read one book this month"><button class="btn" id="gAdd">Add</button></div>
+ <div id="gList"></div></div>
+ <div class="box"><h3 class="c5" style="background:none">🪞 I Am…</h3><div class="q">Say it aloud: "I am curious. I am capable. I am growing every day."</div></div></div>${back('home')}`);
+ const add=()=>{const v=$('#gIn').value.trim();if(!v)return;S.goals.push({t:v,d:false});$('#gIn').value='';save();gList()};
+ $('#gAdd').onclick=add;$('#gIn').onkeydown=e=>{if(e.key==='Enter')add()};gList()},
+
+report(){const sc=scores(),t=top(sc),max=Math.max(1,...Object.values(sc));const has=t[0][1]>0;
+ const br=PUZZLES.filter((p,i)=>S.brain[i]===p.a).length,cqR=S.cq&&S.cq.ans?decideCareer(S.cq.ans):null;
+ const sug=has?CAREERS.filter(c=>c.k===t[0][0]||c.k===t[1][0]).slice(0,6):[];
+ set(`<div class="sec"><h2>📋 ${S.name?esc(S.name)+"'s":'My'} BeyondMe Report</h2><p class="lead">${esc(S.cls)} · built from your activities</p>
+ <div class="stat"><div class="c1"><b>${br}/5</b>Brain Games</div><div class="c2"><b>${cqR?cqR.right+'/'+cqR.apt:'—'}</b>Quiz puzzles</div><div class="c3"><b>${Object.keys(S.done).filter(k=>S.done[k]).length}/8</b>Activities</div></div>
+ ${has?`<h3 style="margin:20px 0 6px">Your strength profile</h3>
+ ${t.map(([k,v])=>`<div class="row"><span>${CLUST[k]}</span><span>${v}</span></div><div class="meter"><i style="width:${v/max*100}%"></i></div>`).join('')}
+ <div class="box" style="margin-top:18px"><h3 class="c4" style="background:none">🌟 You shine as a ${CLUST[t[0][0]]} and ${CLUST[t[1][0]]}</h3>
+ <div class="pad"><b>Careers you may love:</b><div class="grid" style="margin-top:8px">${sug.map((c,i)=>`<button class="card ${C[i%6]}" data-cv="${CAREERS.indexOf(c)}"><b>${c.n}</b><span>${c.s}</span></button>`).join('')}</div></div></div>
+ <p class="lead">This is just a starting point to explore — not a final decision. Talk to your parents and teachers about it! 💬</p>`
+ :`<div class="box"><div class="q">Complete <b>Explore My Interests</b>, <b>Find My Hidden Strengths</b> and <b>Real-Life Challenges</b> to see your strength profile and career ideas.</div><button class="band dk" data-go="menu">Start Activities</button></div>`}
+ <button class="btn alt" id="reset" style="width:100%;margin-top:10px">Start over (clear my answers)</button></div>${back('home')}`);
+ $('#reset').onclick=()=>openDlg(`<h3>Clear all answers?</h3><p class="lead">Your name, answers and goals will be removed from this device.</p><div style="display:flex;gap:10px"><button class="btn" id="yes">Yes, clear</button><button class="btn alt" data-close>Cancel</button></div>`,()=>{$('#yes').onclick=()=>{S={name:'',cls:'Class 4-5',done:{},cq:null,sched:[],brain:{},quiz:{},real:{},creative:{},opinion:{},interests:[],strengths:{},goals:[]};save();closeDlg();go('home')}})}
+};
+
+/* ---------- MY SCHEDULE ---------- */
+IC.clock=SV('<circle cx="24" cy="24" r="18" fill="rgba(255,255,255,.25)"/><path d="M24 13v11l7 5"/>');
+const CATS={Study:['c1','📚'],Homework:['c5','✏️'],Revision:['c3','🔁'],'Play / Sports':['c4','⚽'],Hobby:['c2','🎨'],Other:['c6','⭐']};
+const PRESET=[['Homework','Homework','16:00',60],['Play time','Play / Sports','17:30',45],['Self study','Study','18:30',60],['Revision','Revision','20:00',30],['Read a story book','Hobby','21:00',20]];
+if(!Array.isArray(S.sched))S.sched=[];
+const pad=n=>String(n).padStart(2,'0');
+const dKey=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const addDays=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+const fmtT=t=>{const[h,m]=t.split(':').map(Number);return ((h+11)%12+1)+':'+pad(m)+(h<12?' AM':' PM')};
+const DAYN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+let SD=dKey(new Date());
+function occurs(it,key){const d=new Date(key+'T00:00');if(it.rep==='daily')return key>=it.date;if(it.rep==='weekdays')return key>=it.date&&d.getDay()!==0;return it.date===key}
+function stOf(it,key){if(it.done&&it.done[key])return 'done';const s=new Date(key+'T'+it.time),e=new Date(s.getTime()+it.dur*60000),n=new Date();if(n>e)return 'missed';if(n>=s)return 'now';return 'up'}
+function dayItems(key){return S.sched.filter(it=>occurs(it,key)).sort((a,b)=>a.time.localeCompare(b.time))}
+function missedToday(){const k=dKey(new Date());return dayItems(k).filter(it=>stOf(it,k)==='missed')}
+function toast(html,cls=''){let t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.className='show '+cls;t.innerHTML=html;clearTimeout(t._h);t._h=setTimeout(()=>t.className='',6000)}
+function beep(){try{const a=new (window.AudioContext||window.webkitAudioContext)(),o=a.createOscillator(),g=a.createGain();o.frequency.value=880;o.connect(g);g.connect(a.destination);g.gain.setValueAtTime(.2,a.currentTime);g.gain.exponentialRampToValueAtTime(.001,a.currentTime+.6);o.start();o.stop(a.currentTime+.6)}catch(e){}}
+function sysNote(t,b){try{if(window.Notification&&Notification.permission==='granted')new Notification(t,{body:b})}catch(e){}}
+function checkSched(first){const k=dKey(new Date());const miss=[];let ch=false;
+ dayItems(k).forEach(it=>{it.nf=it.nf||{};const st=stOf(it,k);
+  if(st==='now'&&!it.nf[k+'s']){it.nf[k+'s']=1;ch=true;beep();toast(`⏰ <b>Time for: ${esc(it.t)}</b><br>${fmtT(it.time)} · ${it.dur} min`);sysNote('⏰ BeyondMe: '+it.t,'It is time to start!')}
+  if(st==='missed'&&!it.nf[k+'m']){it.nf[k+'m']=1;it.nf[k+'s']=1;ch=true;miss.push(it)}});
+ if(ch)save();
+ if(miss.length){beep();sysNote('⚠ BeyondMe: task not completed',miss.map(x=>x.t).join(', '));
+  openDlg(`<div style="text-align:center"><div style="font-size:54px">⚠️</div><h2 style="font-size:28px">Task not completed!</h2><p class="lead">${S.name?esc(S.name)+', y':'Y'}ou did not finish ${miss.length>1?'these tasks':'this task'} on time:</p></div>
+  ${miss.map(it=>`<div class="sitem missed"><div class="stime">${fmtT(it.time)}</div><div class="sbody"><b>${CATS[it.cat][1]} ${esc(it.t)}</b><span>${it.dur} min · ${esc(it.cat)}</span></div></div>`).join('')}
+  <p style="text-align:center;font-weight:700">Don't worry — mark it done if you finished, or do it now! 💪</p>
+  <div style="display:flex;gap:10px;flex-wrap:wrap">${miss.length===1?`<button class="btn" data-sdone="${miss[0].id}" data-key="${k}" style="flex:1">✔ I finished it</button>`:''}<button class="btn alt" data-go="schedule" style="flex:1">Open My Schedule</button></div>`)}
+ const hb=$('#missBadge');if(hb){const n=missedToday().length;hb.textContent=n?n+' missed':'';hb.style.display=n?'':'none'}}
+R.schedule=function(){const today=dKey(new Date()),list=dayItems(SD);
+ const days=[...Array(7)].map((_,i)=>{const d=addDays(new Date(),i),k=dKey(d);return `<button class="dchip ${k===SD?'on':''}" data-sday="${k}"><small>${i===0?'Today':i===1?'Tmrw':DAYN[d.getDay()]}</small><b>${d.getDate()}</b></button>`}).join('');
+ const done=list.filter(it=>stOf(it,SD)==='done').length,miss=list.filter(it=>stOf(it,SD)==='missed').length;
+ let wk=0,wd=0;for(let i=0;i<7;i++){const k=dKey(addDays(new Date(),-i));dayItems(k).forEach(it=>{const s=stOf(it,k);if(s==='done'||s==='missed'){wk++;if(s==='done')wd++}})}
+ set(`<div class="sec"><div style="display:flex;align-items:center;gap:12px"><div class="c5" style="width:56px;height:56px;border-radius:18px;display:grid;place-items:center;flex:none"><span style="width:36px;height:36px;display:block">${IC.clock}</span></div><div><h2 style="font-size:28px">My Schedule</h2><p class="lead" style="margin:0">Plan your day. I'll remind you if a task is not completed.</p></div></div>
+ <div class="stat" style="margin-top:14px"><div class="c4"><b>${done}/${list.length}</b>Done ${SD===today?'today':'this day'}</div><div class="c2"><b>${miss}</b>Not completed</div><div class="c1"><b>${wk?Math.round(wd/wk*100):0}%</b>Last 7 days</div></div>
+ <div class="dstrip">${days}</div>
+ ${miss?`<div class="alertbar">⚠️ ${miss} task${miss>1?'s':''} not completed on time. Tap ✔ if you finished it.</div>`:''}
+ <div id="slist">${list.length?list.map(it=>{const s=stOf(it,SD),c=CATS[it.cat]||CATS.Other;return `<div class="sitem ${s}"><div class="stime">${fmtT(it.time)}<small>${it.dur} min</small></div>
+  <div class="sbody"><b>${c[1]} ${esc(it.t)}</b><span>${esc(it.cat)} · ${it.rep==='daily'?'Every day':it.rep==='weekdays'?'Mon–Sat':'Once'}</span>
+  <em class="spill ${s}">${({done:'✔ Completed',missed:'⚠ Not completed',now:'⏰ Do it now',up:'Upcoming'})[s]}</em></div>
+  <div class="sact"><button class="sbtn ok" data-sdone="${it.id}" data-key="${SD}" aria-label="Mark done">${s==='done'?'↺':'✔'}</button><button class="sbtn del" data-sdel="${it.id}" aria-label="Delete">🗑</button></div></div>`}).join('')
+  :`<div class="box"><div class="pad" style="text-align:center"><div style="font-size:44px">🗓️</div><b>No tasks for this day yet.</b><p class="lead">Add a task below, or make a ready-made student timetable in one tap.</p></div></div>`}</div>
+ <div class="box" style="margin-top:16px"><h3>➕ Add a task</h3><form id="sForm" class="pad" style="display:grid;gap:10px">
+  <input id="sT" placeholder="What will you do? e.g. Maths homework" required maxlength="60">
+  <div class="grid"><label><small>Time</small><input id="sTime" type="time" value="${pad((new Date().getHours()+1)%24)}:00" required></label><label><small>How long</small><select id="sDur">${[15,30,45,60,90,120].map(m=>`<option value="${m}" ${m===30?'selected':''}>${m} min</option>`).join('')}</select></label></div>
+  <div class="grid"><label><small>Type</small><select id="sCat">${Object.keys(CATS).map(c=>`<option>${c}</option>`).join('')}</select></label><label><small>Repeat</small><select id="sRep"><option value="once">Only this day</option><option value="daily">Every day</option><option value="weekdays">Mon–Sat</option></select></label></div>
+  <button class="btn" type="submit">Add to My Schedule</button></form></div>
+ <div class="box"><h3>⚡ Quick student timetable</h3><div class="pad"><p class="lead" style="margin-top:0">Adds Homework 4 PM, Play 5:30 PM, Self study 6:30 PM, Revision 8 PM and Reading 9 PM — every day.</p><button class="btn alt" id="sPreset" style="width:100%">Make my timetable</button></div></div>
+ <div class="box"><h3>🔔 Reminders</h3><div class="pad"><p style="margin-top:0">Keep BeyondMe open: it beeps at task time and shows a ⚠️ alert when a task is not completed. Missed tasks also show on the Home screen.</p><button class="btn" id="sNotif" style="width:100%">Turn on phone notifications</button><div class="fb" id="sNMsg"></div></div></div></div>${back('home')}`);
+ $('#sForm').onsubmit=e=>{e.preventDefault();const t=$('#sT').value.trim();if(!t)return;S.sched.push({id:Date.now().toString(36),t,time:$('#sTime').value,dur:+$('#sDur').value,cat:$('#sCat').value,rep:$('#sRep').value,date:SD,done:{},nf:{}});S.done.schedule=true;save();toast('✅ Task added!');R.schedule();checkSched()};
+ $('#sPreset').onclick=()=>{PRESET.forEach((p,i)=>{if(!S.sched.some(x=>x.t===p[0]&&x.time===p[2]))S.sched.push({id:Date.now().toString(36)+i,t:p[0],cat:p[1],time:p[2],dur:p[3],rep:'daily',date:today,done:{},nf:{}})});save();toast('🗓️ Your daily timetable is ready!');R.schedule()};
+ $('#sNotif').onclick=async()=>{const m=$('#sNMsg');try{if(!window.Notification)throw 0;const r=await Notification.requestPermission();m.textContent=r==='granted'?'🔔 Notifications are on!':'Notifications were not allowed. In-app alerts will still work.'}catch(e){m.textContent='This browser does not allow notifications here. In-app alerts and beeps will still work.'}}};
+setInterval(()=>checkSched(),20000);
+setTimeout(()=>checkSched(true),900);
+
+/* ---------- helpers ---------- */
+function markPz(i){const p=PUZZLES[i],v=S.brain[i];document.querySelectorAll(`[data-pz="${i}"]`).forEach(b=>{const j=+b.dataset.o;b.disabled=true;if(j===p.a)b.classList.add('right');else if(j===v)b.classList.add('wrong')});
+ const f=$('#pf'+i);f.textContent=(v===p.a?'✅ Correct! ':'❌ Oops! ')+p.e;f.style.color=v===p.a?'var(--ok)':'var(--no)'}
+function scorePz(){const n=Object.keys(S.brain).length;if(!n)return;const c=PUZZLES.filter((p,i)=>S.brain[i]===p.a).length;$('#pscore').textContent=`Score: ${c} / ${PUZZLES.length}${n===PUZZLES.length?(c>=4?' — Super brain! 🧠🔥':' — Great try, keep practising! 💪'):''}`}
+function quizResult(){const R=decideCareer(S.cq.ans),b=R.best.c,nx=NEXT[S.cls]||NEXT['Class 4-5'];
+ set(`<div class="sec" style="text-align:center"><h2>🎯 Your Career</h2><p class="lead">Decided by your quiz answers</p></div>
+ ${BIG(b.k)}<div class="band c4" style="text-transform:none;display:block;text-align:center"><div style="font-family:'Baloo 2';font-size:clamp(28px,8vw,40px);line-height:1.1">${b.n}</div><small style="font-size:18px;color:var(--ink)"><b>${R.best.p}% match</b> · ${CLUST[b.k]}</small></div>
+ <div class="sec"><div class="box"><div class="pad"><p style="margin:0 0 8px">${b.d}</p><ul><li><b>Why this career?</b> You scored high in ${R.dims.join(', ')}.</li><li><b>Subjects:</b> ${b.s}</li><li><b>Skills:</b> ${b.sk}</li><li><b>Puzzles solved:</b> ${R.right} of ${R.apt}</li></ul></div></div>
+ <h3 style="margin:0 0 6px">Other good matches</h3>${R.list.slice(1,5).map(o=>`<div class="row"><span>${o.c.n}</span><span>${o.p}%</span></div><div class="meter"><i style="width:${o.p}%"></i></div>`).join('')}
+ <div class="box" style="margin-top:18px"><h3>🚀 Your next step (${esc(S.cls)})</h3><div class="q">${nx._||nx[b.k]}</div></div>
+ <p class="lead">This result is a guide to explore, not a final decision. Talk to your parents and teachers too! 💬</p>
+ <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" data-go="report" style="flex:1">📋 My Report</button><button class="btn alt" id="cqRe" style="flex:1">🔄 Retake Quiz</button></div></div>${back()}`);
+ $('#cqRe').onclick=()=>{S.cq=null;S.quiz={step:0,ans:{}};save();R.quiz()}}
+function inRes(){const el=$('#inRes');if(!S.interests.length){el.innerHTML='<p class="lead">Pick a few interests to see matching careers.</p>';return}
+ const sc={};S.interests.forEach(i=>{const f=INTERESTS.find(x=>x[0]===i);if(f)sc[f[1]]=(sc[f[1]]||0)+1});const t=Object.entries(sc).sort((a,b)=>b[1]-a[1]).slice(0,2).map(x=>x[0]);
+ el.innerHTML=`<div class="box"><h3>💡 You seem like a ${t.map(k=>CLUST[k]).join(' & ')}</h3><div class="pad grid">${CAREERS.filter(c=>t.includes(c.k)).slice(0,6).map((c,i)=>`<button class="card ${C[i%6]}" data-cv="${CAREERS.indexOf(c)}"><b>${c.n}</b><span>${c.d}</span></button>`).join('')}</div></div>`}
+function stRes(){const n=Object.keys(S.strengths).length,el=$('#stRes');if(n<STRENGTH.length){el.innerHTML=`<p class="lead" style="text-align:center">${n} of ${STRENGTH.length} answered</p>`;return}
+ const sc={};STRENGTH.forEach((s,i)=>sc[s[1]]=(sc[s[1]]||0)+S.strengths[i]);const t=Object.entries(sc).sort((a,b)=>b[1]-a[1]);
+ el.innerHTML=`<div class="box"><h3 class="c3" style="background:none">⭐ Your hidden strengths</h3><div class="pad">${t.map(([k,v])=>`<div class="row"><span>${CLUST[k]}</span><span>${v}/4</span></div><div class="meter"><i style="width:${v/4*100}%"></i></div>`).join('')}
+ <p style="margin-top:12px"><b>Your superpower: ${CLUST[t[0][0]]}!</b> See your full report for career ideas.</p><button class="btn" data-go="report">📋 Open My Report</button></div></div>`}
+function gList(){$('#gList').innerHTML=S.goals.length?S.goals.map((g,i)=>`<div class="goal"><input type="checkbox" data-gd="${i}" ${g.d?'checked':''} aria-label="Done"><span class="${g.d?'done':''}">${esc(g.t)}</span><button data-gx="${i}" aria-label="Delete">×</button></div>`).join(''):'<div class="pad lead">No goals yet — add your first one!</div>'}
+function openDlg(h,after){$('#dlgBody').innerHTML=h;$('#dlg').classList.add('open');after&&after()}
+function closeDlg(){$('#dlg').classList.remove('open')}
+function go(n){(R[n]||R.home)();try{history.replaceState(null,'','#'+n)}catch(e){}}
+
+/* ---------- events ---------- */
+document.addEventListener('click',e=>{const b=e.target.closest('button,input[type=checkbox]');if(!b)return;const d=b.dataset;
+ if(d.go){closeDlg();go(d.go);return}
+ if(d.sday){SD=d.sday;R.schedule();return}
+ if(d.sdone){const it=S.sched.find(x=>x.id===d.sdone);if(it){it.done=it.done||{};if(it.done[d.key])delete it.done[d.key];else{it.done[d.key]=true;toast('🎉 Great job! Task completed.','ok')}save()}closeDlg();if(location.hash==='#schedule')R.schedule();return}
+ if(d.sdel){openDlg(`<h3>Delete this task?</h3><p class="lead">It will be removed from all days.</p><div style="display:flex;gap:10px"><button class="btn" data-sdelok="${d.sdel}">Delete</button><button class="btn alt" data-close>Cancel</button></div>`);return}
+ if(d.sdelok){S.sched=S.sched.filter(x=>x.id!==d.sdelok);save();closeDlg();R.schedule();return}
+ if('close' in d){closeDlg();return}
+ if(d.chip!=null){botInput(d.chip.startsWith('Tell me about ')?d.chip.slice(14):d.chip);return}
+ if(d.pz!=null){const i=+d.pz;if(S.brain[i]!=null)return;S.brain[i]=+d.o;if(Object.keys(S.brain).length===PUZZLES.length)S.done.brain=true;save();markPz(i);scorePz();return}
+ if(d.cq!=null){const st=S.quiz.step,q=CQ[st];if(!q.ow&&S.quiz.ans[st]!=null)return;S.quiz.ans[st]=+d.cq;save();R.quiz();return}
+ if(d.cqnav!=null){const n=+d.cqnav;if(n>0&&S.quiz.ans[S.quiz.step]==null)return;if(n>0&&S.quiz.step===CQ.length-1){S.cq={ans:S.quiz.ans,best:decideCareer(S.quiz.ans).best.c.n};const k=decideCareer(S.quiz.ans).best.c.k;S.bot=S.bot&&S.bot.top?S.bot:{sc:{[k]:4},top:[k]};S.done.quiz=true;save();quizResult();return}S.quiz.step=Math.max(0,S.quiz.step+n);save();R.quiz();return}
+ if(d.rc!=null){const i=+d.rc;S.real[i]=Object.assign(S.real[i]||{},{c:+d.o});document.querySelectorAll(`[data-rc="${i}"]`).forEach(x=>x.classList.toggle('sel',x===b));save();return}
+ if(d.rs!=null){const i=+d.rs,own=document.querySelector(`[data-own="${i}"]`).value.trim(),v=S.real[i]||{};const f=$('#rf'+i);
+  if(v.c==null&&!own){f.textContent='Please choose an option or write your own.';f.style.color='var(--no)';return}
+  S.real[i]=Object.assign(v,{own,sub:true});S.done.real=REAL.every((r,k)=>S.real[k]&&S.real[k].sub);save();f.textContent=REAL[i].m;f.style.color='var(--ok)';return}
+ if(d.op!=null){const i=+d.op;S.opinion[i]=+d.o;document.querySelectorAll(`[data-op="${i}"]`).forEach(x=>x.classList.toggle('sel',x===b));S.done.opinion=Object.keys(S.opinion).length===OPINION.length;save();
+  if(S.done.opinion)$('#opMsg').textContent='Thank you for sharing your opinions! 💭';return}
+ if(d.in!=null){const it=INTERESTS[+d.in][0],k=S.interests.indexOf(it);k<0?S.interests.push(it):S.interests.splice(k,1);S.done.interests=S.interests.length>0;save();b.classList.toggle('on');b.textContent=(k<0?'✔ ':'')+it;inRes();return}
+ if(d.st!=null){const i=+d.st;S.strengths[i]=+d.v;document.querySelectorAll(`[data-st="${i}"]`).forEach(x=>x.classList.toggle('sel',x===b));S.done.strengths=Object.keys(S.strengths).length===STRENGTH.length;save();stRes();return}
+ if(d.cv!=null){const c=CAREERS[+d.cv];openDlg(`<h2 style="font-size:28px">${c.n}</h2><p class="lead">${CLUST[c.k]}</p><p>${c.d}</p><ul><li><b>Subjects to focus on:</b> ${c.s}</li><li><b>Skills needed:</b> ${c.sk}</li></ul><button class="btn" data-close style="width:100%">Close</button>`);return}
+ if(d.gd!=null){S.goals[+d.gd].d=b.checked;save();gList();return}
+ if(d.gx!=null){S.goals.splice(+d.gx,1);save();gList();return}
+});
+$('#dlg').addEventListener('click',e=>{if(e.target.id==='dlg')closeDlg()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDlg()});
+$('#homeBtn').onclick=()=>go('home');
+go((location.hash||'').slice(1)||'home');
+}
+</script>
+
+
+</body></html>
